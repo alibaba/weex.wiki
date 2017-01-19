@@ -8,7 +8,7 @@ Weex file syntax for Atom
 https://github.com/coffeedeveloper/atom-weex
 
 ## Weex language support by @misakuo
-Language support for IDEA / WebStorm
+Language support for IDEA / WebStorm      
 https://github.com/misakuo/weex-language-support
 
 # Weex file(.we) Editor Syntax Highlight
